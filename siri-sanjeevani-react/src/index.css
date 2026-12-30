@@ -1,0 +1,454 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-padding-top: 118px;
+  }
+  body {
+    font-family: 'Inter', 'Noto Sans Telugu', system-ui, sans-serif;
+    overflow-x: clip;
+  }
+  h1, h2, h3, h4 {
+    font-family: 'Plus Jakarta Sans', 'Inter', 'Noto Sans Telugu', sans-serif;
+  }
+}
+
+/* Signature Left-to-Right Enter & Right-to-Left Leave Sweep Button */
+.btn-sweep {
+  position: relative;
+  overflow: hidden;
+  z-index: 1;
+  transition: color 0.36s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.36s ease;
+}
+
+.btn-sweep::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  transform: scaleX(0);
+  transform-origin: right center;
+  transition: transform 0.38s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.btn-sweep:hover::before,
+.btn-sweep:focus-visible::before {
+  transform: scaleX(1);
+  transform-origin: left center;
+}
+
+/* Primary Dark Navy-Teal -> Medical Teal */
+.btn-sweep-primary {
+  background-color: #102a49;
+  color: #ffffff;
+}
+.btn-sweep-primary::before {
+  background-color: #0f766e;
+}
+
+/* Outline -> Navy-Teal Fill */
+.btn-sweep-outline {
+  background-color: #ffffff;
+  color: #0f172a;
+  border: 1px solid #cdd9e8;
+}
+.btn-sweep-outline::before {
+  background-color: #102a49;
+}
+.btn-sweep-outline:hover {
+  color: #ffffff;
+  border-color: #102a49;
+}
+
+/* Teal Accent -> Deep Navy */
+.btn-sweep-teal {
+  background-color: #1d4ed8;
+  color: #ffffff;
+}
+.btn-sweep-teal::before {
+  background-color: #0c1e35;
+}
+
+/* Emergency SOS -> Darker Crimson */
+.btn-sweep-sos {
+  background-color: #b42318;
+  color: #ffffff;
+}
+.btn-sweep-sos::before {
+  background-color: #7a1811;
+}
+
+/* Custom Cursor (Desktop Fine Pointers Only) */
+.custom-cursor-ring,
+.custom-cursor-dot {
+  display: none;
+  pointer-events: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  border-radius: 9999px;
+  transform: translate(-50%, -50%);
+  z-index: 9999;
+}
+
+@media (pointer: fine) {
+  .custom-cursor-ring {
+    display: block;
+    width: 28px;
+    height: 28px;
+    border: 1.5px solid rgba(29, 78, 216, 0.45);
+    transition: width 0.22s ease, height 0.22s ease, border-color 0.22s ease, background-color 0.22s ease;
+  }
+  .custom-cursor-ring.on-interactive {
+    width: 44px;
+    height: 44px;
+    border-color: #102a49;
+    background-color: rgba(29, 78, 216, 0.08);
+  }
+
+  /* Dot appears clearly when hovering buttons/links */
+  .custom-cursor-dot {
+    display: block;
+    width: 0px;
+    height: 0px;
+    background-color: #1d4ed8;
+    opacity: 0;
+    transition: width 0.18s cubic-bezier(0.22, 1, 0.36, 1), height 0.18s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.18s ease, background-color 0.18s ease;
+  }
+  .custom-cursor-dot.on-interactive {
+    width: 4.5px;
+    height: 4.5px;
+    opacity: 1;
+    background-color: #102a49;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .btn-sweep::before { transition: none; }
+  .custom-cursor-ring, .custom-cursor-dot { display: none !important; }
+}
+
+/* Infinite Horizontal Services Marquee */
+@keyframes marqueeScroll {
+  0% { transform: translateX(0%); }
+  100% { transform: translateX(-50%); }
+}
+.marquee-track {
+  animation: marqueeScroll 32s linear infinite;
+  will-change: transform;
+}
+.marquee-track:hover {
+  animation-play-state: paused;
+}
+@media (prefers-reduced-motion: reduce) {
+  .marquee-track { animation: none; }
+}
+
+    /* Sticky Stacked Department Cards (matching reference scroll effect) */
+    .dept-stack {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      gap: 2rem;
+      padding-bottom: 2.5rem;
+    }
+    .dept-stack-card {
+      position: sticky;
+      top: var(--stack-top, 100px);
+      background: #ffffff;
+      border: 1px solid #dce5f0;
+      border-radius: 1.5rem;
+      box-shadow: 0 -8px 28px -12px rgba(12, 30, 53, 0.12), 0 14px 36px -14px rgba(12, 30, 53, 0.16);
+      overflow: hidden;
+      transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.3s ease;
+    }
+    .dept-stack-card:hover {
+      box-shadow: 0 -8px 32px -10px rgba(29, 78, 216, 0.16), 0 22px 44px -14px rgba(12, 30, 53, 0.22);
+    }
+    .stack-arrow-btn {
+      width: 48px;
+      height: 48px;
+      border-radius: 9999px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background-color: #1d4ed8;
+      color: #ffffff;
+      transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.28s ease;
+    }
+    .dept-stack-card:hover .stack-arrow-btn {
+      background-color: #0c1e35;
+      transform: translateX(4px);
+    }
+
+/* Conditions & Targeted Procedures Interactive Animations */
+@keyframes condCascade {
+  from {
+    opacity: 0;
+    transform: translateY(14px) translateX(-6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) translateX(0);
+  }
+}
+.cond-item {
+  position: relative;
+  overflow: hidden;
+  opacity: 0;
+  animation: condCascade 0.42s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+  transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.24s ease, box-shadow 0.24s ease;
+}
+.cond-item::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 3px;
+  background: linear-gradient(180deg, #2563eb, #0f766e);
+  transform: scaleY(0);
+  transform-origin: center;
+  transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.cond-item:hover {
+  transform: translateX(6px);
+  border-color: #93c5fd;
+  box-shadow: 0 8px 20px -10px rgba(29, 78, 216, 0.18);
+}
+.cond-item:hover::before {
+  transform: scaleY(1);
+}
+.cond-panel {
+  animation: condCascade 0.36s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+.tab-pill {
+  transition: transform 0.2s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.22s ease, color 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+}
+.tab-pill:hover {
+  transform: translateY(-2px);
+}
+.tab-pill.active {
+  transform: scale(1.03);
+  box-shadow: 0 8px 18px -6px rgba(16, 42, 73, 0.32);
+}
+@media (prefers-reduced-motion: reduce) {
+  .cond-item, .cond-panel { animation: none; opacity: 1; }
+}
+
+/* Crisp Orthopedic 3D Depth, Elevation & Micro-Motion */
+.tilt-3d {
+  position: relative;
+  transform-style: preserve-3d;
+  will-change: transform;
+  transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.32s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.25s ease;
+}
+.tilt-3d.is-tilting {
+  transition: transform 0.08s linear, box-shadow 0.2s ease, border-color 0.2s ease;
+  box-shadow: 0 26px 52px -18px rgba(12, 30, 53, 0.24), 0 8px 20px -10px rgba(29, 78, 216, 0.14);
+}
+.tilt-3d::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  pointer-events: none;
+  opacity: 0;
+  background: radial-gradient(380px circle at var(--glare-x, 50%) var(--glare-y, 50%), rgba(255, 255, 255, 0.34), rgba(56, 189, 248, 0.08) 38%, transparent 72%);
+  transition: opacity 0.26s ease;
+  z-index: 4;
+}
+.tilt-3d:hover::after {
+  opacity: 1;
+}
+
+@keyframes floatSlow {
+  0%, 100% { transform: translateY(0px) rotate(0deg); }
+  50% { transform: translateY(-10px) rotate(0.6deg); }
+}
+@keyframes floatReverse {
+  0%, 100% { transform: translateY(0px) rotate(0deg); }
+  50% { transform: translateY(8px) rotate(-0.8deg); }
+}
+@keyframes softOrbDrift {
+  0%, 100% { transform: translate3d(0, 0, 0) scale(1); }
+  50% { transform: translate3d(24px, -18px, 0) scale(1.06); }
+}
+
+.float-3d-slow {
+  animation: floatSlow 5.5s ease-in-out infinite;
+}
+.float-3d-reverse {
+  animation: floatReverse 6.4s ease-in-out infinite;
+}
+.orb-drift {
+  animation: softOrbDrift 11s ease-in-out infinite;
+}
+@media (prefers-reduced-motion: reduce) {
+  .float-3d-slow, .float-3d-reverse, .orb-drift {
+    animation: none !important;
+  }
+}
+
+.hero-sos-float {
+  transition: transform 0.32s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.32s ease;
+  box-shadow: 0 22px 46px -14px rgba(12, 30, 53, 0.26), 0 4px 12px rgba(12, 30, 53, 0.08);
+}
+.hero-sos-float:hover {
+  transform: translateY(-6px) scale(1.02);
+  box-shadow: 0 28px 54px -14px rgba(12, 30, 53, 0.32), 0 6px 14px rgba(12, 30, 53, 0.1);
+}
+.equip-card {
+  position: relative;
+  overflow: hidden;
+  border-left: 3px solid transparent;
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.28s ease, box-shadow 0.28s ease, background-color 0.28s ease;
+}
+.equip-card:hover {
+  background-color: #ffffff;
+  border-color: #cbd5e1;
+  border-left-color: #1d4ed8;
+  box-shadow: 0 18px 36px -16px rgba(12, 30, 53, 0.2);
+}
+.diag-parallax-frame img {
+  transform: scale(1.06) translate3d(0, var(--diag-shift, 0px), 0);
+  transition: transform 0.18s linear;
+  will-change: transform;
+}
+
+/* Interactive 3D Front/Back Anatomical Pain Locator */
+.anatomy-stage {
+  perspective: 1400px;
+  transform-style: preserve-3d;
+  transition: transform 0.32s cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: transform;
+}
+.anatomy-flipper {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transform-style: preserve-3d;
+  transition: transform 0.78s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.anatomy-flipper.is-flipped {
+  transform: rotateY(180deg);
+}
+.anatomy-face {
+  position: absolute;
+  inset: 0;
+  border-radius: 0.75rem;
+  overflow: visible;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  background-color: #f3f6fb;
+}
+.anatomy-face img {
+  border-radius: 0.75rem;
+}
+.anatomy-face-back {
+  transform: rotateY(180deg);
+}
+.anatomy-hotspots-layer {
+  position: absolute;
+  inset: 0;
+  transform: translateZ(18px);
+  pointer-events: none;
+}
+.anatomy-hotspot {
+  position: absolute;
+  width: 28px;
+  height: 28px;
+  margin-left: -14px;
+  margin-top: -14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 9999px;
+  pointer-events: auto;
+  cursor: pointer;
+  z-index: 10;
+  transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.anatomy-hotspot:hover,
+.anatomy-hotspot:focus-visible {
+  transform: scale(1.16);
+  z-index: 30;
+  outline: none;
+}
+.anatomy-hotspot.is-active {
+  z-index: 25;
+}
+.anatomy-hotspot-core {
+  position: relative;
+  width: 11px;
+  height: 11px;
+  border-radius: 9999px;
+  background-color: #102a49;
+  border: 2px solid #ffffff;
+  box-shadow: 0 2px 8px rgba(16, 42, 73, 0.35);
+  transition: background-color 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease;
+}
+.anatomy-hotspot:hover .anatomy-hotspot-core {
+  background-color: #1d4ed8;
+}
+.anatomy-hotspot.is-active .anatomy-hotspot-core {
+  background-color: #0f766e;
+  transform: scale(1.22);
+  box-shadow: 0 0 0 3px rgba(15, 118, 110, 0.22), 0 4px 12px rgba(15, 118, 110, 0.35);
+}
+@keyframes hotspotPulse {
+  0% { transform: scale(0.8); opacity: 0.72; }
+  70% { transform: scale(2.05); opacity: 0; }
+  100% { transform: scale(2.05); opacity: 0; }
+}
+.anatomy-hotspot-ring {
+  position: absolute;
+  inset: 2px;
+  border-radius: 9999px;
+  border: 1.5px solid rgba(29, 78, 216, 0.55);
+  opacity: 0;
+}
+.anatomy-hotspot.is-active .anatomy-hotspot-ring {
+  border-color: rgba(15, 118, 110, 0.65);
+  animation: hotspotPulse 2.1s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+}
+.anatomy-hotspot:hover .anatomy-hotspot-ring {
+  opacity: 0.55;
+  transform: scale(1.25);
+  transition: transform 0.25s ease, opacity 0.25s ease;
+}
+.anatomy-tooltip {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  padding: 4px 9px;
+  border-radius: 7px;
+  background: rgba(12, 30, 53, 0.94);
+  color: #ffffff;
+  box-shadow: 0 8px 18px -6px rgba(12, 30, 53, 0.38);
+  pointer-events: none;
+  transition: opacity 0.22s ease, transform 0.22s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.anatomy-glare {
+  position: absolute;
+  inset: 0;
+  border-radius: 0.75rem;
+  background: radial-gradient(300px circle at var(--plate-glare-x, 50%) var(--plate-glare-y, 35%), rgba(255, 255, 255, 0.28), transparent 68%);
+  opacity: 0.5;
+  z-index: 5;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tilt-3d, .hero-sos-float, .equip-card, .diag-parallax-frame img,
+  .anatomy-stage, .anatomy-flipper, .anatomy-hotspot-ring {
+    transform: none !important;
+    transition: none !important;
+    animation: none !important;
+  }
+  .tilt-3d::after { display: none; }
+  .anatomy-flipper.is-flipped .anatomy-face-front { display: none; }
+  .anatomy-flipper:not(.is-flipped) .anatomy-face-back { display: none; }
+  .anatomy-face-back { transform: none; }
+}

@@ -1,0 +1,328 @@
+export const i18n = {
+  en: {
+    utilEmergency: '24/7 Emergency: 9642 219 319',
+    utilBranch: 'Arts College Road, Srikakulam',
+    utilPortal: 'Patient Portal',
+    hospitalName: 'Siri Sanjeevani Hospitals',
+    hospitalSub: 'Pain Superspeciality & Orthopaedic Center',
+    navDepts: 'Departments',
+    navDoctors: 'Doctors',
+    navDiag: 'Diagnostics',
+    navPatients: 'Patients',
+    navAbout: 'About',
+    navContact: 'Contact',
+    btnBook: 'Book Appointment',
+    btnFindDoc: 'Meet Our Specialists',
+    btnSearch: 'Search',
+    btnProfile: 'View Profile',
+    btnConsult: 'Book Visit',
+    heroBadge: 'Aarogyasri & Health Insurance Accepted • Srikakulam',
+    heroTitle: 'Orthopaedic Surgery &',
+    heroTitle2: 'Advanced Pain Medicine',
+    heroDesc:
+      'Dedicated care for bones, joints, spine, nerves, and chronic pain — combining 10+ years of orthopaedic surgical expertise with stitchless ultrasound-guided and C-Arm guided interventions.',
+    cardEmergLabel: '24/7 Appointment & SOS',
+    deptTag: 'Clinical Specialties',
+    deptTitle: 'Departments & Areas of Care',
+    deptSub:
+      'Comprehensive diagnosis and treatment across bones, joints, spine, nerves, and chronic pain conditions.',
+    treatTag: 'Treatment Directory',
+    treatTitle: 'Conditions & Targeted Procedures',
+    treatSub: 'Browse by body area or search in English and Telugu.',
+    doctorsTag: 'Medical Leadership',
+    doctorsTitle: 'Our Specialists',
+    doctorsSub:
+      'Dedicated specialists combining orthopaedic surgery with interventional pain medicine.',
+    techTag: 'Services & Diagnostics',
+    techTitle: 'Modern In-House Equipment',
+    techSub:
+      'Accurate diagnosis is the foundation of effective pain relief. We utilize modern imaging and interventional devices for targeted, stitchless care.',
+    aboutTag: 'About Siri Sanjeevani',
+    aboutTitle: 'A Decade of Trusted Orthopaedic & Pain Care',
+    aboutP1:
+      'Under the leadership of Dr. Kare Sanjeev Kumar, Siri Sanjeevani Hospitals serves Srikakulam with specialized bone, joint, spine, nerve, muscle, rheumatology, and chronic pain treatments.',
+    resTag: 'Patients & Visitors',
+    resTitle: 'Health Guides & Urgent Care Info',
+    contactTag: 'Location & Contact',
+    contactTitle: 'Visit Siri Sanjeevani Hospitals',
+    causesHeading: 'Conditions & Causes',
+    treatmentsHeading: 'Targeted Treatments',
+  },
+  te: {
+    utilEmergency: '24/7 అత్యవసర సేవలు: 9642 219 319',
+    utilBranch: 'ఆర్ట్స్ కాలేజ్ రోడ్, శ్రీకాకుళం',
+    utilPortal: 'పేషెంట్ పోర్టల్',
+    hospitalName: 'సిరి సంజీవని హాస్పిటల్స్',
+    hospitalSub: 'పెయిన్ సూపర్ స్పెషాలిటీ & ఆర్థోపెడిక్ సెంటర్',
+    navDepts: 'విభాగాలు',
+    navDoctors: 'డాక్టర్లు',
+    navDiag: 'డయాగ్నొస్టిక్స్',
+    navPatients: 'పేషెంట్లు',
+    navAbout: 'మా గురించి',
+    navContact: 'సంప్రదించండి',
+    btnBook: 'అపాయింట్‌మెంట్',
+    btnFindDoc: 'మా డాక్టర్లను కలవండి',
+    btnSearch: 'వెతకండి',
+    btnProfile: 'ప్రొఫైల్',
+    btnConsult: 'బుక్ చేయండి',
+    heroBadge: 'ఆరోగ్యశ్రీ మరియు హెల్త్ ఇన్సూరెన్స్ కలదు • శ్రీకాకుళం',
+    heroTitle: 'ఆర్థోపెడిక్ శస్త్రచికిత్స &',
+    heroTitle2: 'కుట్లు లేని నొప్పి చికిత్సలు',
+    heroDesc:
+      'ఎముకలు, కీళ్ళు, వెన్నెముక, నరాలు మరియు దీర్ఘకాలిక నొప్పులకు గత 10 సం||ల అనుభవంతో అధునాతన వైద్య సేవలు.',
+    cardEmergLabel: '24/7 అపాయింట్‌మెంట్ & SOS',
+    deptTag: 'విభాగాలు',
+    deptTitle: 'ప్రత్యేక వైద్య విభాగాలు',
+    deptSub:
+      'ఎముకలు, కీళ్ళు, వెన్నెముక, కండరాలు, నరాలు మరియు రుమటాలజీ చికిత్సలు.',
+    treatTag: 'చికిత్సల వివరాలు',
+    treatTitle: 'వ్యాధులు & చికిత్సలు',
+    treatSub: 'నొప్పి రకాన్ని ఎంచుకోండి లేదా తెలుగు / ఇంగ్లీష్‌లో వెతకండి.',
+    doctorsTag: 'వైద్య నిపుణులు',
+    doctorsTitle: 'మా స్పెషలిస్ట్ డాక్టర్లు',
+    doctorsSub:
+      'ఆర్థోపెడిక్ మరియు ఇంటర్వెన్షనల్ పెయిన్ మెడిసిన్‌లో అనుభవజ్ఞులు.',
+    techTag: 'సేవలు & డయాగ్నొస్టిక్స్',
+    techTitle: 'ఆధునిక పరికరాలు',
+    techSub:
+      'ఖచ్చితమైన నిర్ధారణ మరియు కోత, కుట్లు లేని చికిత్స కోసం ఆధునిక యంత్రాలు.',
+    aboutTag: 'సిరి సంజీవని గురించి',
+    aboutTitle: 'దశాబ్దపు నమ్మకమైన వైద్య సేవలు',
+    aboutP1:
+      'డా|| కారె సంజీవ్ కుమార్ గారి ఆధ్వర్యంలో శ్రీకాకుళంలో అత్యుత్తమ ఆర్థోపెడిక్ & పెయిన్ కేర్ సేవలు.',
+    resTag: 'పేషెంట్ సమాచారం',
+    resTitle: 'ఆరోగ్య గైడ్స్ & అత్యవసర సూచనలు',
+    contactTag: 'చిరునామా & ఫోన్',
+    contactTitle: 'సిరి సంజీవని హాస్పిటల్స్',
+    causesHeading: 'కారణాలు & సమస్యలు',
+    treatmentsHeading: 'చికిత్సలు',
+  },
+};
+
+export const categories = [
+  {
+    id: 'back',
+    en: 'Back Pain',
+    te: 'నడుము నొప్పి',
+    desc: 'Sciatica, disc nerve pain, spine joint pain, post-surgery and post-pregnancy back pain.',
+    causes: [
+      { en: 'Sciatica', te: 'సయాటికా' },
+      { en: 'Disc-related Nerve Pain', te: 'డిస్క్ వల్ల కలిగే నరం నొప్పి' },
+      { en: 'Spine Muscle Problems', te: 'వెన్ను కండరాల సమస్యలు' },
+      { en: 'Spine / Facet Joint Pain', te: 'వెన్ను జాయింట్ వల్ల కలిగే నొప్పి' },
+      { en: 'Hip / Coccyx / Tailbone Pain', te: 'తుంటి ఎముక / కాకిక్స్ / మూలభాగ నొప్పి' },
+      { en: 'Post-Spine Surgery Pain', te: 'వెన్ను ఆపరేషన్ తర్వాత నొప్పి' },
+      { en: 'Post-Pregnancy Back Pain', te: 'కాన్పు తరువాత కలిగే నొప్పి' },
+    ],
+    treatments: [
+      { en: 'Selective Nerve Root Blocks', te: 'సెలెక్టివ్ నర్వ్ రూట్ బ్లాక్స్' },
+      { en: 'Sacroiliac Joint Injection', te: 'సాక్రో ఇలియాక్ జాయింట్ ఇంజెక్షన్' },
+      { en: 'Caudal Epidural Injection', te: 'కాడల్ ఎపిడ్యురల్ ఇంజెక్షన్' },
+      { en: 'Facet Joint Injection', te: 'ఫెసెట్ జాయింట్ ఇంజెక్షన్' },
+      { en: 'Transforaminal Epidural Injection', te: 'ట్రాన్స్‌ఫొరామినల్ ఎపిడ్యురల్ ఇంజెక్షన్' },
+      { en: 'Medial Branch Block / RF', te: 'మీడియల్ బ్రాంచ్ బ్లాక్ / ఆర్.ఎఫ్.' },
+    ],
+  },
+  {
+    id: 'knee',
+    en: 'Knee Pain',
+    te: 'మోకాలి నొప్పి',
+    desc: 'Osteoarthritis, rheumatoid arthritis, ligament tears, and post-replacement pain.',
+    causes: [
+      { en: 'Osteoarthritis / Knee Wear & Tear', te: 'ఆస్టియోఆర్థరైటిస్ నొప్పి / మోకాలి అరుగుదల నొప్పి' },
+      { en: 'Rheumatoid Arthritis', te: 'రుమటాయిడ్ ఆర్తరైటిస్' },
+      { en: 'Knee Muscle / Ligament Tears', te: 'మోకాలి కండరము చీలికలు' },
+      { en: 'Post-Knee Replacement Pain', te: 'మోకాలి మార్పిడి తర్వాత ఉండే నొప్పి' },
+    ],
+    treatments: [
+      { en: 'Platelet (PRP) Injection for Osteoarthritis', te: 'ప్లేట్‌లెట్ ఇంజెక్షన్ ద్వారా ఆస్టియో ఆర్తరైటిస్ నొప్పిని తగ్గించుట' },
+      { en: 'Knee Tendon PRP Injection', te: 'మోకాలి టెండాన్స్ పి.ఆర్.పి. ఇంజెక్షన్' },
+      { en: 'Genicular Nerve Block / RF', te: 'జెనిక్యులర్ నర్వ్ బ్లాక్ / ఆర్.ఎఫ్.' },
+    ],
+  },
+  {
+    id: 'shoulder',
+    en: 'Shoulder Pain',
+    te: 'భుజం నొప్పి',
+    desc: 'Frozen shoulder, tendon tears, and ultrasound-guided joint injections.',
+    causes: [
+      { en: 'Frozen Shoulder / Joint Stiffness', te: 'భుజం అతుకు నొప్పి / ఫ్రోజెన్ షోల్డర్' },
+      { en: 'Shoulder Tendon Tears', te: 'భుజం టెండాన్ చీలికలు' },
+    ],
+    treatments: [
+      { en: 'Shoulder Tendon / Joint Injection', te: 'భుజం టెండాన్ / భుజం జాయింట్ ఇంజెక్షన్' },
+      { en: 'Suprascapular Nerve Block / RF', te: 'సుప్రాస్కాపులర్ నర్వ్ బ్లాక్ / ఆర్.ఎఫ్.' },
+      { en: 'PRP Injection for Tendon Tears', te: 'ప్లేట్‌లెట్ ఇంజెక్షన్ ద్వారా టెండాన్ చీలికలకు చికిత్స చేయుట' },
+    ],
+  },
+  {
+    id: 'neck',
+    en: 'Neck Pain',
+    te: 'మెడనొప్పి',
+    desc: 'Cervical spondylosis, disc-related nerve pain, and cervical epidural blocks.',
+    causes: [
+      { en: 'Disc-related Nerve Pain', te: 'డిస్క్ వల్ల కలిగే నరము నొప్పి' },
+      { en: 'Neck Joint Pain', te: 'మెడ జాయింట్ నొప్పి' },
+      { en: 'Cervical Spondylosis', te: 'సర్వైకల్ స్పాండిలోసిస్' },
+    ],
+    treatments: [
+      { en: 'Cervical Epidural', te: 'సర్వైకల్ ఎపిడ్యురల్' },
+      { en: 'Facet Joint Injection', te: 'ఫెసెట్ జాయింట్ ఇంజెక్షన్' },
+    ],
+  },
+  {
+    id: 'headache',
+    en: 'Headache',
+    te: 'తలనొప్పి',
+    desc: 'Cluster headache, tension headache, and trigeminal neuralgia care.',
+    causes: [
+      { en: 'Cluster Headache', te: 'క్లస్టర్ తలనొప్పి' },
+      { en: 'Tension Headache', te: 'టెన్షన్ తలనొప్పి' },
+      { en: 'Trigeminal Neuralgia', te: 'ట్రైజెమినల్ న్యూరాల్జియా' },
+    ],
+    treatments: [
+      { en: 'Trigeminal RF', te: 'ట్రైజెమినల్ ఆర్.ఎఫ్.' },
+      { en: 'Sphenopalatine Ganglion Block', te: 'స్ఫీనోపాలటైన్ గ్యాంగ్లియన్ బ్లాక్' },
+    ],
+  },
+  {
+    id: 'other',
+    en: 'Other & Specialities',
+    te: 'ఇతర నొప్పులు & ప్రత్యేకతలు',
+    desc: 'Heel pain, tennis elbow, plantar fasciitis, PRP, Botox, RFA & stitchless procedures.',
+    causes: [
+      { en: 'Rib Pain', te: 'పక్కటెముకల నొప్పి' },
+      { en: 'Testicular Pain', te: 'వృషణాల నొప్పి' },
+      { en: 'Heel Pain & Plantar Fasciitis', te: 'మడమనొప్పి & ప్లాంటార్ ఫెసీటీస్' },
+      { en: 'Tennis Elbow', te: 'టెన్నిస్ ఎల్బో' },
+    ],
+    treatments: [
+      { en: 'Platelet / PRP Injections', te: 'ప్లేట్‌లెట్ / పి.ఆర్.పి. ఇంజెక్షన్స్' },
+      { en: 'Ultrasound Therapy', te: 'ఆల్ట్రా సౌండ్ థెరపి' },
+      { en: 'Botox Injection', te: 'బొటాక్స్ ఇంజెక్షన్' },
+      { en: 'Radio Frequency Ablation', te: 'రేడియో ఫ్రీక్వెన్సీ అబ్లేషన్' },
+      { en: 'Stitchless / Incisionless Special Procedures', te: 'కోత, కుట్లు లేని ప్రత్యేక శస్త్ర చికిత్సలు' },
+    ],
+  },
+];
+
+export const doctors = [
+  {
+    id: 'sanjeev',
+    name: 'DR. KARE SANJEEV KUMAR',
+    displayName: 'Dr. Kare Sanjeev Kumar',
+    telugu: 'డా|| కారె సంజీవ్ కుమార్',
+    quals: 'MBBS., M.S. (Ortho), FIASM, FIIR, FIIDC, FIPM',
+    role: 'Consultant Orthopedic, Arthroscopic, Arthroplasty & Pain Specialist',
+    badge: '10+ Years Experience',
+    bio: 'Over 10 years of distinguished service in Orthopaedic and Pain Medicine, specializing in fracture care, arthroscopy, arthroplasty (joint replacement), and stitchless interventional pain relief.',
+    languages: 'Telugu, English',
+    mode: 'In-person Consultation (24/7 Emergency Support)',
+    image: '/images/dr-sanjeev.jpg',
+    bg: 'bg-clinical-900',
+  },
+  {
+    id: 'sireesha',
+    name: 'DR. EJJAPUREDDI SIREESHA',
+    displayName: 'Dr. Ejjapureddi Sireesha',
+    telugu: 'డా|| ఎజ్జపురెడ్డి శిరీష',
+    quals: 'MBBS., M.D. (Anaesthesia), FIPM, IDRA',
+    role: 'Consultant Anaesthetist & Interventional Pain Physician',
+    badge: 'Interventional Pain',
+    bio: 'Specialist in ultrasound-guided and C-Arm guided interventional pain management, nerve blocks, epidurals, radio frequency ablation, and chronic pain rehabilitation.',
+    languages: 'Telugu, English',
+    mode: 'In-person Consultation',
+    image: '/images/dr-sireesha.jpg',
+    bg: 'bg-[#1a141e]',
+  },
+];
+
+export const equipment = [
+  { title: 'X-Ray', desc: 'Digital imaging for bone, joint, and fracture evaluation.' },
+  { title: 'C-Arm PRP Machine', desc: 'Real-time guidance for epidurals and PRP injections.' },
+  { title: 'Ultra Sound Machine', desc: 'Radiation-free diagnostics and ultrasound-guided nerve blocks.' },
+  { title: 'Radio Frequency Ablation', desc: 'Targeted long-term nerve pain relief without open surgery.' },
+  { title: 'Ozone (O₃) Machine', desc: 'Medical ozone therapy to reduce disc and joint inflammation.', span: true },
+];
+
+export const patientGuides = [
+  {
+    titleEn: 'What to Bring for Your Visit',
+    titleTe: 'మీ విజిట్‌కు తీసుకురావలసినవి',
+    descEn: 'Carry previous X-Ray, MRI, or ultrasound reports, current medication list, and a brief note of when the pain began.',
+    descTe: 'పాత ఎక్స్-రే, MRI లేదా అల్ట్రాసౌండ్ రిపోర్టులు, వాడుతున్న మందుల జాబితా, మరియు నొప్పి ఎప్పుడు మొదలైందో వివరాలు తీసుకురండి.',
+    tagEn: 'OPD Preparation',
+    tagTe: 'OPD సూచనలు',
+  },
+  {
+    titleEn: 'Aarogyasri & Insurance Desk',
+    titleTe: 'ఆరోగ్యశ్రీ & ఇన్సూరెన్స్ డెస్క్',
+    descEn: 'Bring your Aarogyasri card or health insurance / TPA details with valid ID for eligibility verification at hospital reception.',
+    descTe: 'ఆరోగ్యశ్రీ కార్డు లేదా హెల్త్ ఇన్సూరెన్స్ / TPA వివరాలతో పాటు గుర్తింపు కార్డును రిసెప్షన్‌లో చూపించండి.',
+    tagEn: 'Cashless Support',
+    tagTe: 'క్యాష్‌లెస్ సహాయం',
+  },
+  {
+    titleEn: '24/7 Trauma & Fracture Access',
+    titleTe: '24/7 ఫ్రాక్చర్ & అత్యవసర సేవలు',
+    descEn: 'For acute accidents, fractures, dislocations, or sudden severe back pain, call 9642 219 319 directly before arriving.',
+    descTe: 'ప్రమాదాలు, ఎముకలు విరగడం లేదా అకస్మాత్తుగా వచ్చే తీవ్రమైన నొప్పికి నేరుగా 9642 219 319 నంబర్‌కు కాల్ చేయండి.',
+    tagEn: 'Urgent Care',
+    tagTe: 'అత్యవసర విభాగం',
+  },
+];
+
+export const carePathways = [
+  {
+    titleEn: 'Conservative Evaluation',
+    titleTe: 'ప్రాథమిక పరీక్ష & చికిత్స',
+    descEn: 'Detailed physical examination, digital X-Ray or ultrasound imaging, medication review, and posture or activity guidance.',
+    descTe: 'సంపూర్ణ పరీక్ష, ఎక్స్-రే లేదా అల్ట్రాసౌండ్ నిర్ధారణ, మందులు మరియు రోజువారీ జాగ్రత్తల సూచనలు.',
+  },
+  {
+    titleEn: 'Stitchless Interventional Care',
+    titleTe: 'కుట్లు లేని నొప్పి చికిత్సలు',
+    descEn: 'Ultrasound-guided and C-Arm guided nerve blocks, epidurals, PRP injections, Ozone therapy, or Radio Frequency Ablation.',
+    descTe: 'అల్ట్రాసౌండ్ మరియు C-Arm గైడెడ్ నర్వ్ బ్లాక్స్, ఎపిడ్యురల్, PRP ఇంజెక్షన్లు, ఓజోన్ థెరపి లేదా RF అబ్లేషన్.',
+  },
+  {
+    titleEn: 'Orthopaedic Surgery (When Needed)',
+    titleTe: 'అవసరమైనప్పుడు ఆర్థోపెడిక్ శస్త్రచికిత్స',
+    descEn: 'Fracture fixation, arthroscopy, and joint replacement (arthroplasty) when non-surgical options are not sufficient.',
+    descTe: 'సాధారణ చికిత్సలు సరిపోనప్పుడు ఫ్రాక్చర్ శస్త్రచికిత్స, ఆర్థ్రోస్కోపీ, లేదా కీళ్ల మార్పిడి (ఆర్థ్రోప్లాస్టీ).',
+  },
+];
+
+export const patientFaqs = [
+  {
+    qEn: 'Do interventional pain procedures require stitches or open surgery?',
+    qTe: 'ఇంటర్వెన్షనల్ పెయిన్ చికిత్సలకు కుట్లు లేదా పెద్ద ఆపరేషన్ అవసరమా?',
+    aEn: 'Most targeted pain procedures — such as nerve blocks, epidurals, PRP injections, Ozone therapy, and Radio Frequency Ablation — are stitchless, incisionless procedures performed under real-time ultrasound or C-Arm imaging guidance.',
+    aTe: 'చాలా పెయిన్ చికిత్సలు — నర్వ్ బ్లాక్స్, ఎపిడ్యురల్ ఇంజెక్షన్లు, PRP, ఓజోన్ థెరపి, మరియు రేడియో ఫ్రీక్వెన్సీ అబ్లేషన్ — కోత, కుట్లు లేకుండా అల్ట్రాసౌండ్ లేదా C-Arm మార్గదర్శకత్వంతో చేయబడతాయి.',
+  },
+  {
+    qEn: 'Are Aarogyasri and health insurance accepted at Siri Sanjeevani Hospitals?',
+    qTe: 'సిరి సంజీవని హాస్పిటల్స్‌లో ఆరోగ్యశ్రీ మరియు హెల్త్ ఇన్సూరెన్స్ చెల్లుతాయా?',
+    aEn: 'Yes, Aarogyasri and major health insurance / TPA desks are supported. Please bring your card and ID documents to our front desk to check procedure-specific eligibility before admission.',
+    aTe: 'అవును, ఆరోగ్యశ్రీ మరియు హెల్త్ ఇన్సూరెన్స్ / TPA సదుపాయం కలదు. చికిత్సకు ముందు మీ కార్డు మరియు గుర్తింపు పత్రాలతో రిసెప్షన్‌లో అర్హతను నిర్ధారించుకోండి.',
+  },
+  {
+    qEn: 'Which imaging and diagnostic tests are available inside the hospital?',
+    qTe: 'హాస్పిటల్‌లో ఏయే డయాగ్నొస్టిక్ పరికరాలు అందుబాటులో ఉన్నాయి?',
+    aEn: 'We have in-house digital X-Ray, ultrasound machine, C-Arm PRP machine, Radio Frequency Ablation system, and a medical Ozone (O₃) therapy machine for accurate diagnosis and guided treatment.',
+    aTe: 'మా హాస్పిటల్‌లో డిజిటల్ ఎక్స్-రే, అల్ట్రాసౌండ్, C-Arm PRP మెషీన్, రేడియో ఫ్రీక్వెన్సీ అబ్లేషన్, మరియు మెడికల్ ఓజోన్ (O₃) మెషీన్ అందుబాటులో ఉన్నాయి.',
+  },
+  {
+    qEn: 'How can I book an OPD appointment or reach the emergency desk?',
+    qTe: 'OPD అపాయింట్‌మెంట్ ఎలా బుక్ చేయాలి? అత్యవసర నంబర్ ఏమిటి?',
+    aEn: 'You can submit the appointment request form on this page or call our 24/7 hospital desk directly at 9642 219 319 (alternate: 9642 319 419). For fractures or acute emergencies, always call first rather than waiting for a form reply.',
+    aTe: 'ఈ వెబ్‌సైట్‌లోని ఫారమ్ ద్వారా అభ్యర్థన పంపవచ్చు లేదా నేరుగా 24/7 నంబర్ 9642 219 319 (మరొక నంబర్: 9642 319 419) కు కాల్ చేయవచ్చు. అత్యవసర పరిస్థితుల్లో వెంటనే కాల్ చేయండి.',
+  },
+  {
+    qEn: 'What languages are consultations available in?',
+    qTe: 'డాక్టర్ల సంప్రదింపులు ఏ భాషల్లో అందుబాటులో ఉంటాయి?',
+    aEn: 'Both Dr. Kare Sanjeev Kumar and Dr. Ejjapureddi Sireesha consult fluently in Telugu and English so patients and families can clearly understand every diagnosis and treatment option.',
+    aTe: 'డా|| కారె సంజీవ్ కుమార్ మరియు డా|| ఎజ్జపురెడ్డి శిరీష గారు తెలుగు మరియు ఇంగ్లీష్ రెండు భాషల్లో స్పష్టంగా పరీక్షించి చికిత్స వివరాలను తెలియజేస్తారు.',
+  },
+];
+
